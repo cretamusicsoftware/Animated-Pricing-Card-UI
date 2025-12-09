@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<!-- Pricing Cards Component created by CodingNepal -->
+<html lang="en">
+  <head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8" />
+
+    <!-- Responsive scaling for mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Page title -->
+    <title>Pricing Cards</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Main container wrapping the entire pricing component -->
+    <div class="wrapper">
+      <!-- ================= RADIO BUTTON CONTROLS ================= -->
+      <!--
+      These radio inputs control which pricing card is active.
+      CSS uses the :checked state to slide between plans.
+    -->
+      <input type="radio" name="slider" id="tab-1" />
+      <input type="radio" name="slider" id="tab-2" checked />
+      <input type="radio" name="slider" id="tab-3" />
+
+      <!-- ================= PRICING TABS ================= -->
+      <header>
+        <!-- Tab labels linked to radio buttons -->
+        <label for="tab-1" class="tab-1">Basic</label>
+        <label for="tab-2" class="tab-2">Standard</label>
+        <label for="tab-3" class="tab-3">Team</label>
+
+        <!-- Animated slider indicator -->
+        <div class="slider"></div>
+      </header>
+
+      <!-- ================= CARD DISPLAY AREA ================= -->
+      <div class="card-area">
+        <div class="cards">
+          <!-- ------------ BASIC PLAN CARD ------------ -->
+          <div class="row row-1">
+            <!-- Price and description -->
+            <div class="price-details">
+              <span class="price">19</span>
+              <p>For beginner use</p>
+            </div>
+
+            <!-- Features list -->
+            <ul class="features">
+              <li>
+                <i class="fas fa-check"></i
+                ><span>100 GB Premium Bandwidth</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i
+                ><span>FREE 50+ Installation Scripts WordPress Supported</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i
+                ><span>One FREE Domain Registration (.com / .np)</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i
+                ><span>Unlimited Email Accounts & Databases</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- ------------ STANDARD PLAN CARD ------------ -->
+          <div class="row">
+            <div class="price-details">
+              <span class="price">99</span>
+              <p>For professional use</p>
+            </div>
+
+            <ul class="features">
+              <li>
+                <i class="fas fa-check"></i
+                ><span>Unlimited Premium Bandwidth</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i
+                ><span>FREE 200+ Installation Scripts WordPress Supported</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i
+                ><span>Five FREE Domain Registrations (.com / .np)</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i
+                ><span>Unlimited Email Accounts & Databases</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- ------------ TEAM PLAN CARD ------------ -->
+          <div class="row">
+            <div class="price-details">
+              <span class="price">49</span>
+              <p>For team collaboration</p>
+            </div>
+
+            <ul class="features">
+              <li>
+                <i class="fas fa-check"></i
+                ><span>200 GB Premium Bandwidth</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i
+                ><span>FREE 100+ Installation Scripts WordPress Supported</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i
+                ><span>Two FREE Domain Registrations (.com / .np)</span>
+              </li>
+              <li>
+                <i class="fas fa-check"></i
+                ><span>Unlimited Email Accounts & Databases</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Call-to-action button -->
+      <button>Choose plan</button>
+    </div>
+  </body>
+</html>
